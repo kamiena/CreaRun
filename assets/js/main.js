@@ -48,7 +48,7 @@
       menuToggle.focus();
     }
   });
-  window.matchMedia('(min-width: 1080px)').addEventListener('change', (e) => {
+  window.matchMedia('(min-width: 1200px)').addEventListener('change', (e) => {
     if (e.matches) setMenu(false);
   });
 
