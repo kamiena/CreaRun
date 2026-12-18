@@ -134,6 +134,7 @@ p { text-wrap: pretty; }
 }
 
 .br-md, .br-sp { display: none; }
+.nowrap { white-space: nowrap; }
 @media (min-width: 860px) { .br-md { display: inline; } }
 @media (max-width: 599px) { .br-sp { display: inline; } }
 
@@ -2000,4 +2001,9 @@ body.is-menu-open .gnav {
     transition-duration: .01ms !important;
   }
   .js [data-reveal] { transform: none; }
+}
+
+/* 長い見出し（ゲーム実況ありがとうございます）をスマホで2行に収める */
+@media (max-width: 599px) {
+  #letsplayTitle { padding-left: 24px; padding-right: 24px; font-size: min(21px, 5.4vw); }
 }
