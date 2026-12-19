@@ -41,7 +41,7 @@ python3 -m http.server 8000
 
 1. `main` ブランチにマージ
 2. リポジトリの Settings → Pages → Build and deployment で「Deploy from a branch」、Branch を `main` / `/(root)` にして保存
-3. 数分後に `https://kamiena.github.io/CreaRun/` で公開されます
+3. 数分後に `https://crearun.kamiena.com/` で公開されます
 
 独自ドメインなど別のURLで公開する場合は、`index.html` の `og:url` / `og:image` と JSON-LD 内の `image` を公開URLに書き換えてください（SNSでシェアしたときのカード画像に使われます）。
 
@@ -63,5 +63,5 @@ python3 -m http.server 8000
 
 ## 情報の出典
 
-- クレアクラン公式HP：https://kamiena.github.io/CreaClan/#works
+- クレアクラン公式HP：https://creaclan.kamiena.com/#works
 - Steam ストアページ：https://store.steampowered.com/app/2547610/
